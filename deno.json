@@ -1,0 +1,11 @@
+{
+    "name": "@pinta365/arpeggio",
+    "version": "0.0.1",
+    "exports": {
+        ".": "./mod.ts"
+    },
+    "fmt": {
+        "lineWidth": 150,
+        "indentWidth": 4
+    }
+}
