@@ -7,5 +7,10 @@
     "fmt": {
         "lineWidth": 150,
         "indentWidth": 4
+    },
+    "publish": {
+        "exclude": [
+            "examples/"
+        ]
     }
 }
